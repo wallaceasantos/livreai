@@ -1,14 +1,12 @@
 // LivreAI — Prisma Schema para PostgreSQL (Railway.app)
-// Compatível com Connection Pooling (DATABASE_URL + DIRECT_URL)
 
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider  = "postgresql"
-  url       = env("DATABASE_URL")
-  directUrl = env("DIRECT_URL")
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
 }
 
 enum Role {

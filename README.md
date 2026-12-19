@@ -40,7 +40,7 @@ O chat exige a `AIMLAPI_KEY` configurada no `.env` ou no painel administrativo (
 O projeto tem `railway.json` (build `npm run build`, start `prisma migrate deploy && prisma db seed && tsx server.ts`).
 
 1. Crie o serviço no Railway a partir do repositório GitHub.
-2. Adicione o plugin **PostgreSQL** ao projeto. O Railway injeta `DATABASE_URL`; defina também `DIRECT_URL` com o mesmo valor (referência `${{Postgres.DATABASE_URL}}`).
+2. Adicione o plugin **PostgreSQL** ao projeto. O Railway injeta `DATABASE_URL` automaticamente no serviço web.
 3. Configure as variáveis do serviço web:
    - `NODE_ENV=production`
    - `AUTH_SECRET` (string aleatória forte)
