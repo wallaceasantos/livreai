@@ -1,0 +1,6 @@
+{
+  "name": "LivreAI",
+  "description": "Plataforma SaaS de chat com Inteligência Artificial sem censura, 100% em Português do Brasil, pagamento via Pix e privacidade total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
